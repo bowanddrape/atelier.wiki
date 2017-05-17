@@ -18,5 +18,6 @@ Examples of common commands to run are:
 `salt '*' test.ping` see which servers are running  
 `salt -C 'G@roles:couture and G@roles:prod' state.highstate` production deploy project couture  
 `salt -C 'G@roles:couture-cron' cmd.run "systemctl list-timers"` list when scheduled jobs last ran and when they will run next  
+`salt '*' cmd.run "ps -eo pcpu,pmem,pid,args | sort -k 2 -n -r | head -5"` list cpu and ram use of the top 5 processes using the most ram
   
 Obviously this command line interface is a bit dangerous as it's easy to run irreversible commands on unintended servers. If we stick with this tool we will probably eventually set up some UI to make this more friendly, probably integrated either with a continuousIntegration or chat server

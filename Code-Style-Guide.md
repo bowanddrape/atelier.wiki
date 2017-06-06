@@ -1,3 +1,8 @@
+Caveat Lector
+---
+This is by no means an exhaustive style guide, code styles will evolve slightly and will vary from repo to repo. Please pay attention to the surrounding code and follow the patterns within them. If you want to change a style pattern across a codebase, please issue a pull request that *only* has whitespace/code-style changes.
+
+
 Naming Conventions
 ---
 

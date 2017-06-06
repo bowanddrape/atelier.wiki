@@ -59,13 +59,16 @@ let functionName() {
 ` if(err) return callback(err);`
 
 Bad:
-`   let thing = {if_this_takes_up_way_more_than_just_80_characters_then_dont_put_it_on_a_single_line: true};`
+```
+   let thing = {if_this_takes_up_way_more_than_just_80_characters_then_dont_put_it_on_a_single_line: true};
+```
 `const any_trailing_space `
 ```
 let functionName()
 {
   return null;
-}```
+}
+```
 `class Thing{`
 ```
   if(err){

@@ -19,5 +19,6 @@ Examples of common commands to run are:
 `salt -C 'G@roles:couture and G@roles:prod' state.highstate` production deploy project couture  
 `salt -C 'G@roles:couture-cron' cmd.run "systemctl list-timers"` list when scheduled jobs last ran and when they will run next  
 `salt '*' cmd.run "ps -eo pcpu,pmem,pid,args | sort -k 2 -n -r | head -5"` list cpu and ram use of the top 5 processes using the most ram
+`salt '*' cmd.run "curl -s http://169.254.169.254/latest/meta-data/public-ipv4"` get a list of ip addresses to post into your hosts file
   
 Obviously this command line interface is a bit dangerous as it's easy to run irreversible commands on unintended servers. If we stick with this tool we will probably eventually set up some UI to make this more friendly, probably integrated either with a continuousIntegration or chat server
